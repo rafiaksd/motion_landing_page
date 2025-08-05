@@ -8,6 +8,7 @@ import AirBreatherVideo from './components/AirBreatherVideo';
 import SayHelloToMilaSection from './components/SayHelloToMilaSection';
 import CleanHomeSection from './components/CleanHomeSection';
 import MilaFeatureGrid from './components/MilaFeatureGrid';
+import WhiteBlueFormFlow from './components/WhiteBlueFormFlow';
 
 function App() {
   useEffect(() => {
@@ -40,6 +41,7 @@ function App() {
       <SayHelloToMilaSection/>
       <CleanHomeSection/>
       <MilaFeatureGrid/>
+      <WhiteBlueFormFlow/>
     </>
   )
 }
